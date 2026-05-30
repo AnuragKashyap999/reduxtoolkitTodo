@@ -15,8 +15,6 @@ function Todos() {
   }
   
   const handleSave =(todo)=>{
-    // Empty Save Prevent
-    if (!editText.trim()) return
     dispatch(updateTodo(todo.id,
       editText
     ))

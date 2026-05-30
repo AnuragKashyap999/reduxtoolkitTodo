@@ -8,6 +8,8 @@ export default function AddTodo() {
   
   const addTodoHandler=(e)=>{
     e.preventDefault()
+    // Empty Save Prevent
+    if (!input.trim()) return
     dispatch(addTodo(input))
     setInput('')
   }
