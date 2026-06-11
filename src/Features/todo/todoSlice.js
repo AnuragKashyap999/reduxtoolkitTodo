@@ -57,3 +57,12 @@ export const todoSlice = createSlice({
 export const {addTodo,removeTodo,updateTodo} =todoSlice.actions
 
 export default todoSlice.reducer
+
+/*
+Golden Rule
+
+✅ map() → return New Array so store the todo values in the state.todos
+✅ filter() → return New Array
+✅ find() → return Single Element
+✅ forEach() → return No Return Value
+*/ 

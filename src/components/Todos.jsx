@@ -32,16 +32,16 @@ function Todos() {
     {todos.map((todo) => (
       <ul key={todo.id}>
         <div className="flex items-center gap-2">
-          {editId === todo.id ? (
+          {editId === todo.id ? 
             <input
               type="text"
               className="input"
               value={editText}
               onChange={(e) => setEditText(e.target.value)}
             />
-          ) : (
+           : 
             <li>{todo.text}</li>
-          )}
+          }
 
           <button
             className="btn btn-soft"
